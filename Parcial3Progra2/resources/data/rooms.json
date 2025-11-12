@@ -1,0 +1,7 @@
+[
+{ "roomNumber":"666", "typeOfRoom":"DOUBLE_ROOM", "status":"AVAILABLE", "employeeName":"Administrador Principal"},
+{ "roomNumber":"001", "typeOfRoom":"SIMPLE_ROOM", "status":"AVAILABLE", "employeeName":"Santiago Administrador"},
+{ "roomNumber":"002", "typeOfRoom":"SIMPLE_ROOM", "status":"BUSY", "employeeName":"Santiago Administrador"},
+{ "roomNumber":"003", "typeOfRoom":"SIMPLE_ROOM", "status":"AVAILABLE", "employeeName":"Santiago Administrador"},
+{ "roomNumber":"004", "typeOfRoom":"SUITE_ROOM", "status":"AVAILABLE", "employeeName":"Santiago Administrador"}
+]
